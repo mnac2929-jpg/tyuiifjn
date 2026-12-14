@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b25">
+<title>Հայաստանի պետական արգելոցները</title>
+<style>
+:root{--bg:#071713;--panel:#10251f;--panel2:#16342a;--text:#f3f5e9;--muted:#b9c9bb;--green:#a8d58b;--gold:#e4c887;--line:rgba(220,239,219,.14);--shadow:0 22px 70px rgba(0,0,0,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.7}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 80% 0%,rgba(78,130,82,.19),transparent 42%),radial-gradient(ellipse at 0% 60%,rgba(49,101,79,.13),transparent 40%),linear-gradient(145deg,#071713,#0b1d18 55%,#071410)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(7,23,19,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em;display:flex;align-items:center;gap:10px}.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#b5df91,#4b805a);display:grid;place-items:center;color:#10251a;font-size:19px}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--green)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 12px}
+.hero{min-height:600px;display:grid;align-items:center;position:relative;overflow:hidden;padding:80px 0 90px}
+.hero:after{content:"";position:absolute;width:600px;height:600px;right:-90px;top:10px;border-radius:50%;background:radial-gradient(circle at 45% 42%,rgba(166,208,129,.22),rgba(48,91,62,.12) 38%,transparent 68%);border:1px solid rgba(183,216,158,.12);box-shadow:0 0 0 45px rgba(183,216,158,.025),0 0 0 90px rgba(183,216,158,.018)}
+.hero-content{position:relative;z-index:1;max-width:720px}.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:800}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.08;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);font-size:17px;max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{border:1px solid var(--line);border-radius:999px;padding:12px 20px;font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:9px;transition:.2s}.btn.primary{background:var(--green);color:#102319;border-color:var(--green)}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.hero-stats{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}.stat strong{display:block;font-size:25px;color:var(--gold)}.stat small{color:var(--muted);font-size:12px}
+section{padding:82px 0;scroll-margin-top:75px}.section-head{max-width:680px;margin-bottom:32px}.kicker{font-size:11px;letter-spacing:.16em;color:var(--green);font-weight:800;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,44px);line-height:1.18;margin:10px 0 12px;letter-spacing:-.03em}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(23,53,42,.88),rgba(12,34,27,.88));border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}.card .num{font-size:12px;color:var(--gold);letter-spacing:.1em}.card h3{font-size:21px;margin:8px 0}.card p{font-size:14px;color:var(--muted);margin:0}.tag{display:inline-block;color:var(--green);font-size:11px;border:1px solid rgba(168,213,139,.25);border-radius:999px;padding:4px 10px;margin-top:16px}
+.intro-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch}.big-note{padding:32px;border-radius:24px;background:linear-gradient(145deg,#193b2d,#10251e);border:1px solid var(--line)}.big-note h3{font-size:26px;margin:0 0 12px}.big-note p{color:var(--muted);margin:0}.rules{display:grid;gap:10px}.rule{display:flex;gap:13px;align-items:flex-start;padding:15px 17px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.025)}.rule b{color:var(--green);font-size:18px}.rule span{font-size:14px;color:var(--muted)}
+.reserve{padding:0;overflow:hidden}.reserve-top{height:150px;display:flex;align-items:flex-end;padding:22px;background:linear-gradient(0deg,rgba(4,19,14,.8),transparent),radial-gradient(ellipse at 70% 10%,#73966a,#315e45 45%,#142c23)}.reserve-top span{font-size:12px;letter-spacing:.14em;color:#e3edda}.reserve-body{padding:22px}.reserve-body h3{margin:0 0 8px}.reserve-body p{margin:0;color:var(--muted);font-size:13px}.reserve-body .tag{margin-top:14px}
+.detail-layout{display:grid;grid-template-columns:260px 1fr;gap:22px;align-items:start}.side-nav{position:sticky;top:95px;border:1px solid var(--line);border-radius:18px;padding:14px;background:rgba(14,36,28,.8)}.side-nav strong{display:block;padding:7px 9px 12px;color:var(--gold);font-size:12px}.side-nav a{display:block;color:var(--muted);font-size:13px;padding:9px;border-radius:9px}.side-nav a:hover,.side-nav a.active{background:rgba(168,213,139,.12);color:var(--green)}
+.topic{border:1px solid var(--line);border-radius:20px;background:rgba(16,37,31,.75);margin-bottom:13px;overflow:hidden}.topic summary{list-style:none;cursor:pointer;padding:19px 22px;display:flex;justify-content:space-between;gap:14px;align-items:center;font-weight:750}.topic summary::-webkit-details-marker{display:none}.topic summary:after{content:"＋";color:var(--green);font-size:20px}.topic[open] summary:after{content:"−"}.topic .topic-content{padding:0 22px 22px;color:var(--muted);font-size:14px;white-space:pre-line}.speaker{font-size:11px;color:var(--gold);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.callout{border-left:3px solid var(--gold);padding:15px 18px;background:rgba(228,200,135,.07);border-radius:0 12px 12px 0;color:var(--muted);font-size:13px;margin-top:14px}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.time-card{padding:18px;border-top:2px solid var(--green);background:rgba(255,255,255,.035);border-radius:0 0 14px 14px}.time-card b{color:var(--gold);font-size:14px}.time-card p{font-size:12px;color:var(--muted);margin:8px 0 0}
+.closing{border:1px solid var(--line);border-radius:26px;padding:38px;background:linear-gradient(120deg,rgba(39,78,54,.75),rgba(13,35,27,.9));text-align:center}.closing h2{font-size:clamp(28px,4vw,42px);margin:0 0 12px}.closing p{max-width:760px;margin:0 auto;color:var(--muted)}
+footer{padding:30px 0 45px;color:#8fa596;font-size:12px;border-top:1px solid var(--line)}footer .foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.progress{position:fixed;top:72px;left:0;height:2px;background:var(--green);width:0;z-index:30}
+@media(max-width:800px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:16px 22px 22px;background:#0b1e18;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.hero{min-height:550px}.hero:after{right:-330px;opacity:.65}.grid{grid-template-columns:1fr}.intro-grid{grid-template-columns:1fr}.detail-layout{grid-template-columns:1fr}.side-nav{position:static;display:flex;overflow:auto;gap:4px}.side-nav strong{display:none}.side-nav a{white-space:nowrap}.timeline{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.hero{padding:65px 0}.hero p{font-size:15px}.hero-stats{gap:20px}.stat strong{font-size:21px}section{padding:62px 0}.card{padding:21px}.timeline{grid-template-columns:1fr}.closing{padding:27px 20px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="brand-mark">✦</span> ԲՆՈՒԹՅԱՆ ՊԱՀՊԱՆՈՒԹՅՈՒՆ</a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">Արգելոցը</a><a href="#reserves">3 արգելոցները</a><a href="#khosrov">Խոսրովի անտառը</a><a href="#protection">Պահպանություն</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Բացել ցանկը">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-content">
+  <div class="eyebrow">Աշխարհագրություն · 9-րդ դասարան · Գործնական աշխատանք</div>
+  <h1>Հայաստանի <span>պետական</span><br>արգելոցները</h1>
+  <p>Վիրտուալ ճամփորդություն դեպի Հայաստանի պահպանվող բնական տարածքները՝ բացահայտելու դրանց պատմությունը, անկրկնելի էկոհամակարգերն ու պահպանության կարևորությունը։</p>
+  <div class="actions"><a class="btn primary" href="#about">Սկսել ճամփորդությունը <span>↗</span></a><a class="btn" href="#reserves">Ծանոթանալ արգելոցներին</a></div>
+  <div class="hero-stats">
+   <div class="stat"><strong>3</strong><small>պետական արգելոց</small></div>
+   <div class="stat"><strong>35 000+</strong><small>հեկտար՝ ընդհանուր տարածք (ըստ ներկայացված նյութի)</small></div>
+   <div class="stat"><strong>1981</strong><small>Էրեբունու հիմնադրման տարի</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">01 / Հասկացություն</div><h2>Ի՞նչ է պետական արգելոցը</h2><p>Արգելոցը բնության հատուկ պահպանվող տարածք է, որտեղ բնական համակարգերը պահպանվում են մարդու միջամտությունը հնարավորինս սահմանափակելով։</p></div>
+  <div class="intro-grid">
+   <div class="big-note"><h3>Բնությունը՝ իր օրենքներով</h3><p>Արգելոցը պարզապես անտառ կամ զբոսայգի չէ։ Այն տարածք է, որտեղ առաջնայինը բնական էկոհամակարգերի, հազվագյուտ տեսակների և բնական գործընթացների երկարաժամկետ պահպանումն է։ Այստեղ մարդը պետք է գործի սահմանված կանոններով և չվնասի բնությանը։</p></div>
+   <div class="rules">
+    <div class="rule"><b>01</b><span>Արգելվում է որսը, ձկնորսությունը և կենդանիներին անհանգստացնելը։</span></div>
+    <div class="rule"><b>02</b><span>Արգելվում են ծառահատումը, բույսերի ու բնական նմուշների հավաքումը։</span></div>
+    <div class="rule"><b>03</b><span>Գիտական ուսումնասիրություններն իրականացվում են թույլտվությամբ և վերահսկողությամբ։</span></div>
+    <div class="rule"><b>04</b><span>Այցելությունները հնարավոր են միայն տվյալ տարածքի սահմանված կարգով։</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="reserves">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">02 / Հայաստանի պահպանվող տարածքները</div><h2>Երեք արգելոց՝ երեք տարբեր աշխարհ</h2><p>Յուրաքանչյուր արգելոց ունի իր առանձնահատուկ բնությունը և պահպանության առաքելությունը։</p></div>
+  <div class="grid">
+   <article class="card reserve"><div class="reserve-top"><span>ԱՐԱՐԱՏԻ ՄԱՐԶ</span></div><div class="reserve-body"><div class="num">01 / ՊԱՏՄՈՒԹՅՈՒՆ ԵՎ ԿԵՆՍԱԲԱԶՄԱԶԱՆՈՒԹՅՈՒՆ</div><h3>«Խոսրովի անտառ»</h3><p>Հայաստանի ամենահայտնի և ամենամեծ պետական արգելոցներից մեկը։ Հայտնի է բազմազան լանդշաֆտներով, գիհու նոսրանտառներով, վայրի կենդանիներով և պատմական հուշարձաններով։</p><span class="tag">1958 թ.՝ պետական արգելոց</span></div></article>
+   <article class="card reserve"><div class="reserve-top" style="background:linear-gradient(0deg,rgba(4,19,14,.8),transparent),radial-gradient(ellipse at 70% 10%,#89a978,#37694c 45%,#142c23)"><span>ՍՅՈՒՆԻՔԻ ՄԱՐԶ</span></div><div class="reserve-body"><div class="num">02 / ԿՈՒՍԱԿԱՆ ԼԱՅՆԱՏԵՐԵՎ ԱՆՏԱՌՆԵՐ</div><h3>«Շիկահող»</h3><p>Հարուստ անտառային էկոհամակարգ՝ կաղնու, բոխու, հաճարենու և կենու ծառերով։ Այստեղ բնակվում են բազմաթիվ վայրի կենդանիներ, այդ թվում՝ հազվագյուտ տեսակներ։</p><span class="tag">1958 թ.՝ հիմնադրում</span></div></article>
+   <article class="card reserve"><div class="reserve-top" style="background:linear-gradient(0deg,rgba(4,19,14,.8),transparent),radial-gradient(ellipse at 70% 10%,#b3a46c,#66754c 45%,#142c23)"><span>ԵՐԵՎԱՆԻ ՀԱՐԵՎԱՆՈՒԹՅԱՄԲ</span></div><div class="reserve-body"><div class="num">03 / ԳԵՆԵՏԻԿԱԿԱՆ ՀԱՐՍՏՈՒԹՅՈՒՆ</div><h3>«Էրեբունի»</h3><p>Փոքր տարածքով, բայց մեծ գիտական նշանակությամբ արգելոց։ Պահպանում է վայրի ցորենի և հացահատիկային մշակաբույսերի հազվագյուտ նախնիներին։</p><span class="tag">1981 թ.՝ հիմնադրում</span></div></article>
+  </div>
+ </div>
+</section>
+
+<section id="khosrov">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">03 / Գլխավոր ուսումնասիրություն</div><h2>«Խոսրովի անտառ» պետական արգելոց</h2><p>Պատմական հիշողություն, բարձրությունների փոփոխություն և կենդանի բնության բացառիկ բազմազանություն։ Բացեք բաժինները՝ յուրաքանչյուր թեման ուսումնասիրելու համար։</p></div>
+  <div class="detail-layout">
+   <aside class="side-nav"><strong>ԲԱԺԻՆՆԵՐ</strong><a href="#history">Պատմական արմատներ</a><a href="#geography">Աշխարհագրություն</a><a href="#flora">Բուսական աշխարհ</a><a href="#fauna">Կենդանական աշխարհ</a><a href="#heritage">Հուշարձաններ</a></aside>
+   <div>
+    <details class="topic" id="history" open><summary>Պատմական արմատներ <span class="speaker">Հասմիկ</span></summary><div class="topic-content">«Խոսրովի անտառը» պետական արգելոցի կարգավիճակ է ստացել 1958 թվականին։ Սակայն տարածքի պահպանության պատմությունը շատ ավելի հին է։ Ըստ պատմական ավանդության՝ 4-րդ դարում հայոց արքա Խոսրով Բ Կոտակը հրամայել է Գառնիից մինչև Դվին ձգվող լանջերին անտառներ տնկել և կենդանիներ ու թռչուններ բաց թողնել՝ ստեղծելով արքայական որսատեղի։ Այս պատմությունը հիշատակվում է Մովսես Խորենացու «Հայոց պատմություն» աշխատության մեջ։</div></details>
+    <details class="topic" id="geography"><summary>Աշխարհագրությունը և բնական գոտիները <span class="speaker">Հովո</span></summary><div class="topic-content">Արգելոցը գտնվում է Արարատի մարզում՝ Գեղամա լեռնավահանի հարավ-արևմտյան լանջերին, Ազատ և Վեդի գետերի ավազաններում։ Բարձրությունները տատանվում են մոտ 700–2800 մետրի սահմաններում։ Բարձրությունների մեծ տարբերության շնորհիվ հանդիպում են տարբեր բնական պայմաններ՝ կիսաանապատային և լեռնատափաստանային տարածքներից մինչև նոսրանտառներ ու մերձալպյան մարգագետիններ։ Արգելոցը բաժանված է չորս տեղամասի՝ Գառնիի, Կաքավաբերդի, Խոսրովի և Խաչաձորի։</div></details>
+    <details class="topic" id="flora"><summary>Բուսական աշխարհը <span class="speaker">Լիլյա</span></summary><div class="topic-content">Խոսրովի արգելոցում հանդիպում են շուրջ 1850 տեսակ բարձրակարգ բույսեր։ Դրանց մի մասը հազվագյուտ է կամ գրանցված է Հայաստանի Կարմիր գրքում։ Արգելոցի բնորոշ բուսական համակեցություններից են գիհու և կաղնու նոսրանտառները։ Գիհին դանդաղ աճող, երկարակյաց ծառ է․ որոշ առանձնյակներ կարող են ապրել մի քանի հարյուր տարի։</div></details>
+    <details class="topic" id="fauna"><summary>Կենդանական աշխարհը <span class="speaker">Նինել և Մնաց</span></summary><div class="topic-content">Արգելոցում հանդիպում են բեզոարյան այծեր, հայկական մուֆլոններ, գորշ արջեր, գայլեր, լուսաններ, աղվեսներ և այլ կաթնասուններ։ Տարածքում արձանագրվել է նաև կովկասյան ընձառյուծի ներկայությունը։ Թռչուններից հանդիպում են անգղեր, գառնանգղեր և քարարծիվներ։ Տարածքի ժայռոտ ու լեռնային միջավայրը կարևոր բնակավայր է բազմաթիվ թռչունների և սողունների համար։</div><div class="callout">Նշում․ Մնացի տրամադրած ելույթի տեքստը կիսատ էր ավարտվում, ուստի այս հատվածը լրացված է ընդհանուր, համառոտ նկարագրությամբ։</div></details>
+    <details class="topic" id="heritage"><summary>Բնության և պատմության հուշարձանները <span class="speaker">Սոֆի</span></summary><div class="topic-content">Արգելոցի տարածքում և հարակից հատվածներում պահպանվել են պատմամշակութային հուշարձաններ՝ Հավուց Թառ վանական համալիրը, Աղջոց վանքը, Խոսրովակերտ հնավայրը և Կաքավաբերդը։ Բնական տեսարժան վայրերից հայտնի են Աստղիկի և Վահագնի ջրվեժները, ինչպես նաև Ազատ գետի կիրճի բազալտե սյուները։ Այս տարածքում բնությունն ու պատմական ժառանգությունը լրացնում են միմյանց։</div></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="other">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">04 / Մյուս արգելոցները</div><h2>Էրեբունի և Շիկահող</h2><p>Երկու տարբեր բնական աշխարհ, որոնք լրացնում են Հայաստանի պահպանվող տարածքների ընդհանուր պատկերը։</p></div>
+  <div class="grid">
+   <article class="card"><div class="num">ԷՐԵԲՈՒՆԻ · 1981</div><h3>Վայրի ցորենի գանձարանը</h3><p>«Էրեբունի» արգելոցի հիմնական նշանակությունը վայրի հացահատիկային բույսերի, հատկապես ցորենի վայրի տեսակների պահպանումն է։ Դրանք արժեքավոր են գիտության և մշակաբույսերի ապագա բարելավման համար, քանի որ կարող են կրել դիմացկունության կարևոր հատկանիշներ։</p><span class="tag">Գենետիկական բազմազանություն</span></article>
+   <article class="card"><div class="num">ՇԻԿԱՀՈՂ · 1958</div><h3>Սյունիքի անտառային աշխարհը</h3><p>Շիկահողի արգելոցը գտնվում է Սյունիքի մարզում։ Այստեղ պահպանվում են կաղնու, բոխու, հաճարենու, ընկուզենու և կենու անտառային համակեցություններ։ Արգելոցի կենդանական աշխարհում կան գորշ արջ, այծյամ, լուսան և այլ տեսակներ։</p><span class="tag">Անտառային էկոհամակարգեր</span></article>
+   <article class="card"><div class="num">ԸՆԴՀԱՆՈՒՐ ՆՊԱՏԱԿ</div><h3>Պահպանել բնական ժառանգությունը</h3><p>Արգելոցները նպաստում են կենսաբազմազանության պահպանմանը, գիտական հետազոտություններին և բնական էկոհամակարգերի երկարաժամկետ ուսումնասիրմանը։</p><span class="tag">Բնության պահպանություն</span></article>
+  </div>
+ </div>
+</section>
+
+<section id="protection">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">05 / Մարտահրավերներ</div><h2>Վտանգներն ու պահպանության կարևորությունը</h2><p>Պահպանվող տարածքների գոյությունը դեռ չի նշանակում, որ դրանք վտանգներից լիովին պաշտպանված են։</p></div>
+  <div class="intro-grid">
+   <div class="big-note"><div class="eyebrow">2017 · Օգոստոս</div><h3>Հրդեհը՝ որպես լուրջ վտանգ</h3><p>2017 թվականի օգոստոսին Խոսրովի արգելոցում տեղի ունեցած խոշոր հրդեհը ցույց տվեց, թե որքան խոցելի կարող են լինել բնական էկոհամակարգերը։ Հրդեհները վնասում են բուսական ծածկույթը, կենդանիների բնակավայրերը և երկար ժամանակով խաթարում բնական հավասարակշռությունը։</p></div>
+   <div class="rules">
+    <div class="rule"><b>01</b><span>Չվառել խարույկ արգելված կամ չնախատեսված վայրերում։</span></div>
+    <div class="rule"><b>02</b><span>Չթողնել աղբ, հատկապես ապակի և այլ վտանգավոր թափոններ։</span></div>
+    <div class="rule"><b>03</b><span>Չվնասել բույսերին և չանհանգստացնել վայրի կենդանիներին։</span></div>
+    <div class="rule"><b>04</b><span>Հետևել արգելոցի աշխատակիցների ցուցումներին և սահմանված երթուղիներին։</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="team">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">06 / Մեր աշխատանքը</div><h2>Գործնական աշխատանքի մասնակիցները</h2><p>Նյութը ներկայացվել է խմբային աշխատանքի ձևաչափով։</p></div>
+  <div class="timeline">
+   <div class="time-card"><b>Ալիսա</b><p>Ներածություն․ ի՞նչ է արգելոցը</p></div>
+   <div class="time-card"><b>Էլեն Հովհաննիսյան</b><p>Հայաստանի երեք արգելոցների ընդհանուր պատկերը և եզրափակիչ խոսքը</p></div>
+   <div class="time-card"><b>Էլեն Հակոբյան</b><p>«Էրեբունի» արգելոցի գաղտնիքը</p></div>
+   <div class="time-card"><b>Նարեկ Հարությունյան</b><p>«Շիկահողի» կուսական անտառները</p></div>
+   <div class="time-card"><b>Հասմիկ</b><p>Խոսրովի արգելոցի պատմական արմատները</p></div>
+   <div class="time-card"><b>Հովո</b><p>Խոսրովի աշխարհագրությունը և գոտիները</p></div>
+   <div class="time-card"><b>Լիլյա</b><p>Խոսրովի բուսական աշխարհը</p></div>
+   <div class="time-card"><b>Նինել</b><p>Խոսրովի կենդանական աշխարհը</p></div>
+   <div class="time-card"><b>Մնաց</b><p>Թռչուններն ու սողունները</p></div>
+   <div class="time-card"><b>Սոֆի</b><p>Բնության և պատմության հուշարձանները</p></div>
+   <div class="time-card"><b>Արման</b><p>Վտանգներն ու պահպանության կարևորությունը</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap"><div class="closing"><div class="eyebrow">Մեր ուղերձը</div><h2>Պահպանենք այն, ինչ մեզ է պատկանում</h2><p>Հայաստանի պետական արգելոցները մեր բնական ժառանգության կենդանի գանձարաններն են։ Դրանք պահպանելը միայն մասնագետների պարտականությունը չէ․ բնության հանդեպ պատասխանատվությունը սկսվում է յուրաքանչյուրիս ամենօրյա վերաբերմունքից։ Ճանաչենք, գնահատենք և պահպանենք մեր հայրենի բնությունը։</p><div class="actions" style="justify-content:center"><a class="btn primary" href="#home">Վերադառնալ սկիզբ ↑</a></div></div></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>Աշխարհագրություն · 9-րդ դասարան</span><span>Թեմա՝ Հայաստանի պետական արգելոցները</span><span>Ուսումնական mini-site</span></div></footer>
+<script>
+const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const progress=document.getElementById('progress');
+window.addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+'%'});
+const sideLinks=document.querySelectorAll('.side-nav a');
+const sections=[...sideLinks].map(a=>document.querySelector(a.getAttribute('href')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){sideLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-20% 0px -65% 0px'});
+sections.forEach(s=>s&&observer.observe(s));
+</script>
+</body></html>
